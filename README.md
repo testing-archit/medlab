@@ -6,5 +6,3 @@ A Tkinter desktop app for booking diagnostic lab tests. Enter the patient's name
 pip install reportlab
 python app.py
 ```
-
-Doctor names and phone numbers in the app are sample data.
